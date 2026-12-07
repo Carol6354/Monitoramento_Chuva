@@ -1,0 +1,3 @@
+Zona Norte;3;25.5
+Centro;4;72.0
+Vila Beira Rio;5;130.4
